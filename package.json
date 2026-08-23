@@ -1,6 +1,6 @@
 {
   "name": "homebridge-zengge-ledenet",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "HomeKit support via Homebridge for ZENGGE / LEDENET LED controllers running newer OEM firmware (model 0x6E, ZG-BL-HONGRUI) that existing Magic Home plugins cannot talk to.",
   "displayName": "ZENGGE / LEDENET Lights",
   "license": "GPL-3.0-or-later",
